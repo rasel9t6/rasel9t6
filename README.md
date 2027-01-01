@@ -41,7 +41,7 @@ This is my primary open-source project — a structured progression from Go fund
 
 <p align="center">
   <a href="https://github.com/swe-labs/the-go-engineer">
-    <img src="metrics/the-go-engineer.svg" alt="The Go Engineer repository metrics" width="100%" />
+    <img src="metrics/the-go-engineer.svg" alt="The Go Engineer repository metrics" width="480" />
   </a>
 </p>
 
@@ -135,11 +135,11 @@ An npm package for custom interactive cursor experiences with SSR support and ze
 ## Engineering Metrics
 
 <p align="center">
-  <img src="metrics/profile-overview.svg" alt="GitHub profile overview metrics" width="100%" />
+  <img src="metrics/profile-overview.svg" alt="GitHub profile overview metrics" width="480" />
 </p>
 
 <p align="center">
-  <img src="metrics/contributions.svg" alt="Contribution calendar" width="100%" />
+  <img src="metrics/contributions.svg" alt="Contribution calendar" width="480" />
 </p>
 
 ---
