@@ -20,7 +20,7 @@
 
 ---
 
-I'm a self-taught developer based in Chattogram, Bangladesh, who started with JavaScript and the React ecosystem, and has since built hands-on experience in **Go**, **backend engineering**, **system design**, and **production operations**.
+I'm a self-taught developer based in Chattogram, Bangladesh. I started with JavaScript and the React ecosystem, and have since built hands-on experience in **Go**, **backend engineering**, **system design**, and **production operations** — my Go work lives in [The Go Engineer](https://github.com/swe-labs/the-go-engineer) below.
 
 I work by building. My open-source work lives here on GitHub — real projects, real tests, real architecture decisions documented as I go.
 
