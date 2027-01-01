@@ -1,12 +1,5 @@
 <img width="100%" alt="Rasel Hossen — Full-Stack & Go Backend Developer" src="https://github.com/user-attachments/assets/7b37bb75-2c61-4517-9442-5af270c74855" />
 
-<h1 align="center">Rasel Hossen</h1>
-
-<p align="center">
-  Full-Stack Developer with Go backend engineering experience.<br/>
-  Based in Chattogram, Bangladesh. Building in public.
-</p>
-
 <p align="center">
   <a href="https://www.linkedin.com/in/rasel-9t6/">
     <img src="https://img.shields.io/badge/LinkedIn-rasel--9t6-0A66C2?style=flat-square&logo=linkedin" alt="LinkedIn" />
@@ -27,7 +20,7 @@
 
 ---
 
-I'm a self-taught developer who started with JavaScript and the React ecosystem, and has since built hands-on experience in **Go**, **backend engineering**, **system design**, and **production operations**.
+I'm a self-taught developer based in Chattogram, Bangladesh, who started with JavaScript and the React ecosystem, and has since built hands-on experience in **Go**, **backend engineering**, **system design**, and **production operations**.
 
 I work by building. My open-source work lives here on GitHub — real projects, real tests, real architecture decisions documented as I go.
 
@@ -146,8 +139,7 @@ An npm package for custom interactive cursor experiences with SSR support and ze
 </p>
 
 <p align="center">
-  <img src="metrics/languages.svg" alt="Most-used languages" width="49%" />
-  <img src="metrics/contributions.svg" alt="Contribution calendar" width="49%" />
+  <img src="metrics/contributions.svg" alt="Contribution calendar" width="100%" />
 </p>
 
 ---
